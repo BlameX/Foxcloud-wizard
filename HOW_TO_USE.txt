@@ -1,0 +1,39 @@
+============================================================
+  Cloudflare Worker Bot - Simple User Guide
+============================================================
+
+HOW TO USE:
+-----------
+1. Double-click "WorkerBot.exe"
+2. A browser window will open for Cloudflare login
+3. Complete the login in your browser
+4. Wait for the bot to finish (it will show progress)
+5. Copy the subscription URL that appears at the end
+
+THAT'S IT! No installation or setup needed.
+
+REQUIREMENTS:
+-------------
+✓ Windows computer
+✓ Internet connection
+✓ Cloudflare account (sign up free at dash.cloudflare.com)
+
+WHAT HAPPENS:
+-------------
+- Automatically downloads necessary files
+- Creates a Cloudflare Worker
+- Configures everything
+- Deploys the worker
+- Shows you the subscription URL
+
+TROUBLESHOOTING:
+----------------
+- If browser doesn't open: Copy the URL from the console window
+- If port error: Close other apps or restart computer
+- If download fails: Check internet connection
+
+The bot will automatically download all required files, so you don't
+need to prepare anything beforehand. Just run it!
+
+============================================================
+
